@@ -9,16 +9,6 @@
 </div>
 
 <br>
-
-<h3>🛠️ Stack Tecnológico</h3>
-
-
-<h3>📌 En qué estoy trabajando</h3>
-<ul>
-  <li>🔭 Construyendo proyectos Full Stack con React y Node.js.</li>
-  <li>🌱 Profundizando en arquitectura de software y bases de datos.</li>
-</ul>
-
 ### 🛠️ Tech Stack & Especialidades
 
 **🗺️ GIS, Geoespacial & Optimización**
@@ -36,3 +26,9 @@
 **🚀 Infraestructura, Testing & Metodologías**
 * **Servidores & DevOps:** Docker, Ubuntu Server, Nginx, Apache, IIS, CI/CD, Bind9, Certbot.
 * **Testing & Control:** Git, GitHub, Pytest, PHPUnit | Scrum, Kanban, GAMS.
+
+<h3>📌 En qué estoy trabajando</h3>
+<ul>
+  <li>🔭 Construyendo proyectos Full Stack con React y Node.js.</li>
+  <li>🌱 Profundizando en arquitectura de software y bases de datos.</li>
+</ul>
