@@ -10,10 +10,10 @@
 
 <br>
 ### 🛠️ Tech Stack & Especialidades
-
+<br>
 **🗺️ GIS, Geoespacial & Optimización**
 * **Motores & APIs:** PostGIS, Oracle Spatial, OpenLayers, OSRM, Google Maps API, ArcGIS API (Python), OpenStreetMap.
-* **Formatos & Algoritmos:** GeoJSON, Shapefiles, KML, Raster | Grafos, Dijkstra, TSP | Gams.
+* **Formatos & Optimización:** GeoJSON, Shapefiles, KML, Raster | Grafos, Dijkstra, TSP, Gams
 
 **⚙️ Backend & Bases de Datos**
 * **Node.js & Python:** NestJS, Express, TypeORM, Django, Flask.
