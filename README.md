@@ -13,19 +13,19 @@
 
 **🗺️ GIS, Geoespacial & Optimización**
 * **Motores & APIs:** PostGIS, Oracle Spatial, OpenLayers, OSRM, Google Maps API, ArcGIS API (Python), OpenStreetMap.
-* **Formatos & Algoritmos:** GeoJSON, Shapefiles, KML, Raster | Grafos, Dijkstra, TSP (Problema del Viajante).
+* **Formatos & Algoritmos:** GeoJSON, Shapefiles, KML, Raster | Grafos, Dijkstra, TSP | Gams.
 
 **⚙️ Backend & Bases de Datos**
 * **Node.js & Python:** NestJS, Express, TypeORM, Django, Flask.
 * **Otros Ecosistemas:** PHP (Laravel), C# (ASP.NET, Office API).
-* **Bases de Datos:** PostgreSQL, MariaDB, SQL Server.
+* **Bases de Datos:** PostgreSQL, MariaDB, SQL Server, Oracle.
 
 **💻 Frontend & Mobile**
 * React, Vite, ReCharts, Bootstrap, Android Studio (Kotlin / Java).
 
 **🚀 Infraestructura, Testing & Metodologías**
 * **Servidores & DevOps:** Docker, Ubuntu Server, Nginx, Apache, IIS, CI/CD, Bind9, Certbot.
-* **Testing & Control:** Git, GitHub, Pytest, PHPUnit | Scrum, Kanban, GAMS.
+* **Testing & Control:** Git, GitHub, Pytest, PHPUnit | Scrum, Kanban.
 
 <h3>📌 En qué estoy trabajando</h3>
 <ul>
