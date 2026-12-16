@@ -1,16 +1,26 @@
-## Hi there 👋
+<div align="center">
+  <h1>Hola, soy Cristian González P. 👋</h1>
+  <p><strong>Desarrollador Web Full Stack</strong> enfocado en crear aplicaciones web rápidas, escalables y con buen diseño.</p>
 
-<!--
-**CristianGonzalezP/CristianGonzalezP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <p>
+    <a href="https://linkedin.com" target="_blank">LinkedIn</a> •
+    <a href="mailto:tu-correo@ejemplo.com">Email</a>
+  </p>
+</div>
 
-Here are some ideas to get you started:
+<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h3>🛠️ Stack Tecnológico</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev" alt="Mi Stack Tecnológico" />
+</p>
+
+<br>
+
+<h3>📌 En qué estoy trabajando</h3>
+<ul>
+  <li>🔭 Construyendo proyectos Full Stack con React y Node.js.</li>
+  <li>🌱 Profundizando en arquitectura de software y bases de datos.</li>
+</ul>
+
