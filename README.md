@@ -9,8 +9,11 @@
 </div>
 
 <br>
-### 🛠️ Tech Stack & Especialidades
+
+<h3>🛠️ Tech Stack & Especialidades</h3>
+
 <br>
+
 **🗺️ GIS, Geoespacial & Optimización**
 * **Motores & APIs:** PostGIS, Oracle Spatial, OpenLayers, OSRM, Google Maps API, ArcGIS API (Python), OpenStreetMap.
 * **Formatos & Optimización:** GeoJSON, Shapefiles, KML, Raster | Grafos, Dijkstra, TSP, Gams
