@@ -24,7 +24,7 @@
 * **Bases de Datos:** PostgreSQL, MariaDB, MySQL, SQL Server, Oracle.
 
 **💻 Frontend & Mobile**
-* React, Vite, ReCharts, Bootstrap, Android Studio (Kotlin / Java).
+* React, Vite, ReCharts, Chart.js, Bootstrap, Android Studio (Kotlin / Java).
 
 **🚀 Infraestructura, Testing & Metodologías**
 * **Servidores & DevOps:** Docker, Ubuntu Server, Nginx, Apache, IIS, CI/CD, Bind9, Certbot.
