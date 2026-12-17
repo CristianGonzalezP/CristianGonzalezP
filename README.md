@@ -4,7 +4,6 @@
 
   <p>
     <a href="https://linkedin.com" target="_blank">LinkedIn</a> •
-    <a href="mailto:tu-correo@ejemplo.com">Email</a>
   </p>
 </div>
 
