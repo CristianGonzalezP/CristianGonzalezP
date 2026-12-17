@@ -15,7 +15,7 @@
 
 **🗺️ GIS, Geoespacial & Optimización**
 * **Motores & APIs:** PostGIS, Oracle Spatial, OpenLayers, OSRM, Google Maps API, ArcGIS API (Python), OpenStreetMap.
-* **Formatos & Optimización:** GeoJSON, Shapefiles, KML, Raster | Grafos, Dijkstra, TSP, Gams
+* **Formatos & Optimización:** GeoJSON, Shapefiles, KML, Raster | Grafos, Kmeans, Dijkstra, TSP, Gams
 
 **⚙️ Backend & Bases de Datos**
 * **Node.js & Python:** NestJS, Express, TypeORM, Django, Flask.
