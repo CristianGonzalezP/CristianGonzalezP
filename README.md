@@ -3,7 +3,7 @@
   <p><strong>Desarrollador Web Full Stack</strong> enfocado en crear aplicaciones web rápidas, escalables y con buen diseño.</p>
 
   <p>
-    <a href="https://linkedin.com" target="_blank">LinkedIn</a> •
+    <a href="www.linkedin.com/in/cristian-gonzalez-pb" target="_blank">LinkedIn</a>
   </p>
 </div>
 
