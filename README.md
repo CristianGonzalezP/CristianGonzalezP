@@ -13,22 +13,28 @@
 <h3>🛠️ Tech Stack & Especialidades</h3>
 
 <br>
-
+<p>
 **🗺️ GIS, Geoespacial & Optimización**
 * **Motores & APIs:** PostGIS, Oracle Spatial, OpenLayers, OSRM, Google Maps API, ArcGIS API (Python), OpenStreetMap.
 * **Formatos & Optimización:** GeoJSON, Shapefiles, KML, Raster | Grafos, Dijkstra, TSP, Gams
-
+</p>
+<p>
 **⚙️ Backend & Bases de Datos**
 * **Node.js & Python:** NestJS, Express, TypeORM, Django, Flask.
 * **Otros Ecosistemas:** PHP (Laravel), C# (ASP.NET, Office API).
-* **Bases de Datos:** PostgreSQL, MariaDB, SQL Server, Oracle.
-
+* **Bases de Datos:** PostgreSQL, MariaDB, MySQL, SQL Server, Oracle.
+</p>
+<p>
 **💻 Frontend & Mobile**
 * React, Vite, ReCharts, Bootstrap, Android Studio (Kotlin / Java).
-
+</p>
+<p>
 **🚀 Infraestructura, Testing & Metodologías**
 * **Servidores & DevOps:** Docker, Ubuntu Server, Nginx, Apache, IIS, CI/CD, Bind9, Certbot.
 * **Testing & Control:** Git, GitHub, Pytest, PHPUnit | Scrum, Kanban.
+</p>
+
+<br>
 
 <h3>📌 En qué estoy trabajando</h3>
 <ul>
