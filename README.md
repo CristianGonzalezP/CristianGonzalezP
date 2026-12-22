@@ -27,7 +27,7 @@
 
 **🚀 Infraestructura, Testing & Metodologías**
 * **Servidores & DevOps:** Docker, Ubuntu Server, Nginx, Apache, IIS, CI/CD, Bind9, Certbot.
-* **Testing & Control:** Git, GitHub, Pytest, PHPUnit | Scrum, Kanban.
+* **Testing & Control:** Git, GitHub, Jest, @nestjs/testing, Pytest | Scrum, Kanban.
 
 <br>
 <h3>📌 En qué estoy trabajando</h3>
