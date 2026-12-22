@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hola, soy Cristian González P. 👋</h1>
-  <p><strong>Desarrollador Web Full Stack</strong> enfocado en crear aplicaciones web rápidas, escalables y con excelente diseño.</p>
+  <p><strong>Desarrollador Full Stack</strong> enfocado en crear aplicaciones rápidas, escalables y con excelente diseño.</p>
 
   <p>
     <a href="www.linkedin.com/in/cristian-gonzalez-pb" target="_blank">LinkedIn</a>
