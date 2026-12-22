@@ -20,7 +20,7 @@
 **⚙️ Backend & Bases de Datos**
 * **Node.js & Python:** NestJS, Express, TypeORM, Django, Flask.
 * **Otros Ecosistemas:** PHP (Laravel), C# (ASP.NET, Office API).
-* **Bases de Datos:** PostgreSQL, MariaDB, MySQL, SQL Server, Oracle.
+* **Bases de Datos:** PostgreSQL, MariaDB/MySQL, SQL Server, Oracle.
 
 **💻 Frontend & Mobile**
 * React, Vite, ReCharts, Chart.js, Bootstrap, Android Studio (Kotlin / Java).
