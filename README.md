@@ -4,9 +4,10 @@
 
 **Desarrollador Full Stack**. Creo e implemento herramientas de gestión prácticas que resuelven problemas reales de operación.
 
-🛠️ **Lo que hago :** Sistemas administrativos, paneles de control, automatizaciones y herramientas internas funcionales.
-🔍 **Punto fuerte:** Disfruto leer y analizar bases de código extensas para entender su lógica, depurar errores y escalar sistemas ya existentes.
-⚙️*Mi enfoque  :** Código claro, soluciones mantenibles y uso inteligente de herramientas modernas para entregar valor
+-🛠️ **Lo que hago :** Sistemas administrativos, paneles de control, automatizaciones y herramientas internas funcionales.
+-🔍 **Punto fuerte:** Disfruto leer y analizar bases de código extensas para entender su lógica, depurar errores y escalar sistemas ya existentes.
+-⚙️*Mi enfoque  :** Código claro, soluciones mantenibles y uso inteligente de herramientas modernas para entregar valor
+
   <p>
     <a href="www.linkedin.com/in/cristian-gonzalez-pb" target="_blank">LinkedIn</a>
   </p>
