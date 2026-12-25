@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hola, soy Cristian González P. 👋</h1>
-  <p><strong>Desarrollador Full Stack. </strong>Creo herramientas de gestión funcionales y me especializo en entender, depurar y escalar sistemas existentes.</p>
+  <p><strong>Desarrollador Full Stack. </strong>Creo herramientas de gestión funcionales y me especializo en entender, depurar y escalar sistemas</p>
 
   <p>
     <a href="www.linkedin.com/in/cristian-gonzalez-pb" target="_blank">LinkedIn</a>
