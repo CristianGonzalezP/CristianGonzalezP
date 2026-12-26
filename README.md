@@ -1,17 +1,13 @@
 <div align="center">
   <h1>Hola, soy Cristian González P. 👋</h1>
+  <h1>Full stack developer</h1>
 </div>
 
-**Desarrollador Full Stack**. Creo e implemento herramientas de gestión prácticas que resuelven problemas reales de operación.
-
--🛠️ **Lo que hago :** Sistemas administrativos, paneles de control, automatizaciones y herramientas internas funcionales.
--🔍 **Punto fuerte:** Disfruto leer y analizar bases de código extensas para entender su lógica, depurar errores y escalar sistemas ya existentes.
--⚙️*Mi enfoque  :** Código claro, soluciones mantenibles y uso inteligente de herramientas modernas para entregar valor
+Experto en desarrollo de herramientas para softwares de gestión y me especializo en analizar y mantener sistemas complejos.
 
 <p>
   <a href="www.linkedin.com/in/cristian-gonzalez-pb" target="_blank">LinkedIn</a>
 </p>
-
 
 <br>
 
