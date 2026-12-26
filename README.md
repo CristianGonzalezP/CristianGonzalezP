@@ -11,7 +11,7 @@
   <p>
     <a href="www.linkedin.com/in/cristian-gonzalez-pb" target="_blank">LinkedIn</a>
   </p>
-</div>
+
 
 <br>
 
