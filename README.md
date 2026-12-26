@@ -1,7 +1,7 @@
 <div align="center">
   <h2>Hola, soy Cristian González P. 👋</h2>
   <p><strong>Full Stack Developer</strong> especializado en desarrollar herramientas para software de gestión.</p>
-  <p>Mi fortaleza es analizar y mantener sistemas extensos y complejos.</p>
+  <p>Fuerte capacidad para analizar, diseñar y escalar sistemas complejos, asegurando su estabilidad, rendimiento y evolución continua.</p>
   <p><a href="https://www.linkedin.com/in/cristian-gonzalez-pb" target="_blank">LinkedIn</a></p>
 </div>
 
