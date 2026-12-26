@@ -8,9 +8,9 @@
 -🔍 **Punto fuerte:** Disfruto leer y analizar bases de código extensas para entender su lógica, depurar errores y escalar sistemas ya existentes.
 -⚙️*Mi enfoque  :** Código claro, soluciones mantenibles y uso inteligente de herramientas modernas para entregar valor
 
-  <p>
-    <a href="www.linkedin.com/in/cristian-gonzalez-pb" target="_blank">LinkedIn</a>
-  </p>
+<p>
+  <a href="www.linkedin.com/in/cristian-gonzalez-pb" target="_blank">LinkedIn</a>
+</p>
 
 
 <br>
