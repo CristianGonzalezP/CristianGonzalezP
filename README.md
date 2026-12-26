@@ -1,13 +1,9 @@
 <div align="center">
   <h1>Hola, soy Cristian González P. 👋</h1>
-  <h1>Full stack developer</h1>
+  <h2>Full stack developer</h2>
+  <p>Experto en desarrollo de herramientas para softwares de gestión y me especializo en analizar y mantener sistemas complejos.</p>
+  <p><a href="www.linkedin.com/in/cristian-gonzalez-pb" target="_blank">LinkedIn</a></p>
 </div>
-
-Experto en desarrollo de herramientas para softwares de gestión y me especializo en analizar y mantener sistemas complejos.
-
-<p>
-  <a href="www.linkedin.com/in/cristian-gonzalez-pb" target="_blank">LinkedIn</a>
-</p>
 
 <br>
 
