@@ -24,7 +24,7 @@
 * React, Vite, ReCharts, Chart.js, Bootstrap, Android Studio (Kotlin / Java).
 
 **🚀 Infraestructura, Testing & Metodologías**
-* **Servidores & DevOps:** Docker, Ubuntu Server, Nginx, Apache, IIS, CI/CD, Bind9, Certbot.
+* **Servidores & DevOps:** Docker, Ubuntu Server, Nginx, Apache, IIS, CI/CD, Certbot.
 * **Testing & Control:** Git, GitHub, Jest, @nestjs/testing, Pytest | Scrum, Kanban.
 
 <br>
